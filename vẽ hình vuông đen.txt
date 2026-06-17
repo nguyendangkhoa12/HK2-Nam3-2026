@@ -1,0 +1,16 @@
+vẽ hình vuông đen
+vẽ hình tròn
+giao 2 hình
++ quét dòng
++ loang
+-am ban
+- can bang histogram
+- mp bit
+- ???
+- nén linh hoạt
+- lọc
+- tbinh
+- MEdian
+- b/ thông
++ thấp, cao, tb
+- đạo hàm
